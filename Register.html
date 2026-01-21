@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+    <link rel="stylesheet" href="css/Registration.css">
+</head>
+<body>
+    
+        <form action="">
+            <h1>Create an Account</h1>
+
+            <label for="firstname">First Name</label>
+            <input type="text" placeholder="Enter First Name" id="firstname" required>
+            <br><br>
+
+            <label for="surname">Surname</label>
+            <input type="text" placeholder="Enter Surname" id="surname" required>
+            <br><br>
+
+            <label for="email">Email Address</label>
+            <input type="email" placeholder="Enter Your Email" id="email" required>
+            <br><br>
+
+            <label for="password">Create a Password</label>
+            <input type="password" placeholder="Enter Password" id="password" required>
+            <br><br>
+
+            <label for="phonenumber">Contact</label>
+            <input type="tel" placeholder="Enter Phone Number" id="phonenumber" required>
+            <br><br>
+
+            <label for="DateofBirth">Date Of Birth</label>
+            <input type="date" id="DateOfBirth" required>
+            <br><br>
+            
+            <label for="dateandtime">Date and Time</label>
+            <input type="datetime-local" id="dateandtime" required>
+            <br><br>
+
+            <label for="Photo">Upload a Photo</label>
+            <input type="file"id="Photo" required>
+            <br><br>
+
+            <label for="YOS">Year Of Study</label>
+            <!--DropDown Menus-->
+            <select name="" id="YOS">
+                <option value="" disabled>Choose One Option</option>
+                <option value="">1st Year</option>
+                <option value="">2nd Year</option>
+                <option value="">3rd Year</option>
+                <option value="">4th Year</option>
+            </select>
+            <br><br>
+
+            <p>Choose Your Favourite Football Team</p>
+            <input type="radio" name="team" id="ManchesterUnited"><label for="ManchesterUnited">Manchester United</label>
+            <br>
+            <input type="radio" name="team" id="Chelsea"><label for="Chelsea">Chelsea</label>
+            <br>
+            <input type="radio" name="team" id="Newcastle"><label for="Newcastle">Newcastle</label>
+            <br>
+            <input type="radio" name="team" id="Brighton"><label for="Brighton">Brighton </label>
+
+
+            <p>Choose Web Programming Languages</p>
+            <input type="checkbox">
+            <label for="php" id="php"name="PHP">PHP</label>
+            <br>
+            <input type="checkbox">
+            <label for="html" id="html" name="HTML">HTML</label>
+            <br>
+            <input type="checkbox">
+            <label for="swift" id="swift" name="Swift">Swift</label>
+            <br>
+            <input type="checkbox">
+            <label for="python" id="python" name="Python">Python</label>
+            <br><br>
+
+            <label for="message">Message</label>
+            <br>
+            <textarea name="" id="message" cols="80" rows="20" placeholder="Tell us a little about yourself"></textarea>
+            <br><br>
+            <button type="submit">Submit</button>
+
+
+        </form>
+
+
+</body>
+</html>
